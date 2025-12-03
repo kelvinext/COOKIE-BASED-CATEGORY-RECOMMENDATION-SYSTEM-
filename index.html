@@ -1,0 +1,146 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+<title>Welcome</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Welcome to Amazon Lite</h1>
+<p><a href="login.php">Login</a> or <a href="register.php">Register</a></p>
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome | Amazon Lite</title>
+
+<style>
+/* ====== RESET ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ====== BACKGROUND ====== */
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top left, #1e1e2f, #111);
+    color: #fff;
+    overflow: hidden;
+    position: relative;
+}
+
+/* ====== BACKGROUND ANIMATION ====== */
+body::before, body::after {
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ffd70033, transparent 70%);
+    filter: blur(60px);
+    animation: float 6s ease-in-out infinite alternate;
+}
+body::before {
+    top: 10%;
+    left: 10%;
+}
+body::after {
+    bottom: 10%;
+    right: 10%;
+    animation-delay: 3s;
+}
+
+@keyframes float {
+    from { transform: translateY(0) scale(1); }
+    to { transform: translateY(30px) scale(1.1); }
+}
+
+/* ====== CONTAINER ====== */
+.container {
+    text-align: center;
+    z-index: 2;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== TITLE ====== */
+h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffd700;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 15px rgba(255, 215, 0, 0.3); }
+    to { text-shadow: 0 0 35px rgba(255, 215, 0, 0.7); }
+}
+
+/* ====== TAGLINE ====== */
+.tagline {
+    font-size: 1.1rem;
+    color: #ccc;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+/* ====== BUTTONS ====== */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 28px;
+    background: linear-gradient(90deg, #ffd700, #ffcc33);
+    color: #111;
+    font-weight: 600;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.7);
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}
+</style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Welcome to Amazon Lite</h1>
+        <p class="tagline">Shop Smart. Save More. Experience Simplicity.</p>
+        <a href="login.php" class="btn">Login</a>
+        <a href="register.php" class="btn">Register</a>
+    </div>
+</body>
+</html>
